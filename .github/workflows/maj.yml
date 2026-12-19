@@ -1,0 +1,29 @@
+name: maj-fsrs
+
+on:
+  push:
+    paths:
+      - a_traiter.json
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: maj-fsrs
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install "fsrs>=5,<7"
+      - run: python scripts/fsrs_maj.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "MAJ FSRS"
+          git push
