@@ -1,0 +1,74 @@
+{
+  "cartes": {
+    "C001": {
+      "fr": "J'ai fini par lui en parler.",
+      "en": "I ended up talking to him about it.",
+      "piege": "finally au lieu de ended up + -ing",
+      "fsrs": {
+        "card_id": 1797683253778,
+        "state": 2,
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "due": "2026-12-20T12:27:33.779836+00:00",
+        "last_review": "2026-12-19T12:27:33.779836+00:00"
+      }
+    },
+    "C002": {
+      "fr": "Au début, je n'osais pas, mais finalement ça s'est bien passé.",
+      "en": "At first I didn't dare, but in the end it went fine.",
+      "piege": "finally au lieu de in the end",
+      "fsrs": {
+        "card_id": 1797683253779,
+        "state": 2,
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "due": "2026-12-20T12:27:33.780976+00:00",
+        "last_review": "2026-12-19T12:27:33.780976+00:00"
+      }
+    },
+    "C003": {
+      "fr": "Je n'ai pas eu le temps de passer te voir.",
+      "en": "I didn't have time to drop by.",
+      "piege": "come seeing you ; drop by / come and see you",
+      "fsrs": {
+        "card_id": 1797683253781,
+        "state": 2,
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "due": "2026-12-20T12:27:33.782104+00:00",
+        "last_review": "2026-12-19T12:27:33.782104+00:00"
+      }
+    },
+    "C004": {
+      "fr": "Je te rappelle demain, promis.",
+      "en": "I'll call you back tomorrow, I promise.",
+      "piege": "call you sans back",
+      "fsrs": {
+        "card_id": 1797683253782,
+        "state": 2,
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "due": "2026-12-20T12:27:33.783219+00:00",
+        "last_review": "2026-12-19T12:27:33.783219+00:00"
+      }
+    },
+    "C005": {
+      "fr": "Ça fait des semaines que je repousse.",
+      "en": "I've been putting it off for weeks.",
+      "piege": "calque It has been weeks that ; postpone au lieu de put off",
+      "fsrs": {
+        "card_id": 1797683253783,
+        "state": 2,
+        "step": null,
+        "stability": 0.212,
+        "difficulty": 6.4133,
+        "due": "2026-12-20T12:27:33.784330+00:00",
+        "last_review": "2026-12-19T12:27:33.784330+00:00"
+      }
+    }
+  }
+}
